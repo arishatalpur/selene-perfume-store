@@ -1,44 +1,78 @@
-# Selene Perfume Store
+# 🌸 Selene Perfume Store
 
-A modern perfume e-commerce website built using React and Vite.
+A modern luxury perfume e-commerce website built using **React** and **Vite**.
 
-## Features
+## ✨ Features
 
-- Elegant landing page
+- Elegant luxury UI
+- Responsive design
 - Hero section
 - Best Sellers section
 - Why Choose Us section
-- Responsive design
-- Clean component-based architecture
+- Shopping cart interface
+- Professional footer
 
-## Technologies Used
+## 🛠 Technologies Used
 
 - React
 - Vite
 - JavaScript
-- CSS3
 - HTML5
+- CSS3
 
-## Installation
+---
 
-Clone the repository:
+# 📷 Screenshots
+
+## Homepage
+
+![Homepage](screenshots/homepage.png)
+
+---
+
+## Best Sellers
+
+![Best Sellers](screenshots/bestsellers.png)
+
+---
+
+## Why Choose Us
+
+![Why Choose Us](screenshots/whyChooseUs.png)
+
+---
+
+## Footer
+
+![Footer](screenshots/footer.png)
+
+---
+
+## 🚀 Installation
+
+Clone the repository
 
 ```bash
 git clone https://github.com/arishatalpur/selene-perfume-store.git
 ```
 
-Install dependencies:
+Install dependencies
 
 ```bash
 npm install
 ```
 
-Run the project:
+Run the project
 
 ```bash
 npm run dev
 ```
 
-## Author
+---
 
-Arisha Fatima Talpur
+## 👩‍💻 Author
+
+**Arisha Fatima Talpur**
+
+GitHub:
+https://github.com/arishatalpur
